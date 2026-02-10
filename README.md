@@ -9,7 +9,7 @@ I also enjoy building reliable web applications and backend services, and am wor
 
 A few things I've done:
 - Raised $24,000 on Kickstarter to publish *Mage Tower*, a board game sold in game stores across the U.S. and Europe.
-- Turned *Mage Tower* into a video game on Steam, currently in Early Access with a full release planned for February 2026.
+- Turned *Mage Tower* into a video game on Steam, currently in Early Access.
 
 Here’s a preview:
 
