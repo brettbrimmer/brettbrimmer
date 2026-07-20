@@ -2,16 +2,13 @@ Hi, I'm Brett Brimmer.
 
 I work with:
 - Object-oriented programming
-- Web development
-- Game design
+- Full-stack web development
+- Game development and design
 
-I also enjoy building reliable web applications and backend services, and am working my way toward larger, production-scale systems.
+I build web applications, backend services, and interactive systems - with a focus on scalable, production-ready software.
 
 A few things I've done:
-- Raised $24,000 on Kickstarter to publish *Mage Tower*, a board game sold in game stores across the U.S. and Europe.
-- Turned *Mage Tower* into a video game on Steam, currently in Early Access.
+- Raised over $24,000 on Kickstarter to publish *Mage Tower*, a board game sold in game stores across the U.S. and Europe.
+- Designed, developed, and released a video game adaptation of Mage Tower on Steam, where it is currently available in Early Access.
 
-Here’s a preview:
-
-https://github.com/user-attachments/assets/a89a6bff-6ac9-4043-b4e7-c1180b9b8274
-
+[![Watch the Mage Tower Steam trailer](https://img.youtube.com/vi/MV5vARLOQXk/hqdefault.jpg)](https://www.youtube.com/watch?v=MV5vARLOQXk)
